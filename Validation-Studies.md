@@ -1,0 +1,1 @@
+Validation studies have been performed using the NASA "Check-Cases for Verification of 6-Degree-of-Freedom Flight Vehicle Simulations" reports.
