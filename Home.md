@@ -3,6 +3,10 @@ Welcome to the FlightSim wiki!
 This simulator was built for control and estimation research for fixed-winged aircraft at the University of Minnesota. The simulator is built around low-speed UAV aircraft but has also been used for hypersonic vehicle simulation.
 
 
+https://github.com/user-attachments/assets/bc480704-d14d-42ac-a56c-af5a927e1730
+
+
+
 ***
 
 The features of this simulator include the following:
